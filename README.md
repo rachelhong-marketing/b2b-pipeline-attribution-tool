@@ -1,6 +1,6 @@
 # B2B Pipeline Attribution Tool
 
-> **B2B Campaign Lifecycle Toolkit**, step 9 of 9
+> **B2B Campaign Toolkit**, step 9 of 9
 >
 > [1. Position](https://github.com/rachelhong-marketing/b2b-product-marketing-agent) → [2. Plan](https://github.com/rachelhong-marketing/b2b-campaign-assistant) → [3. Content](https://github.com/rachelhong-marketing/b2b-content-strategy-assistant) → [4. Audit](https://github.com/rachelhong-marketing/b2b-geo-audit-kit) → [5. Set up](https://github.com/rachelhong-marketing/b2b-paid-media-planner) → [6. Test](https://github.com/rachelhong-marketing/b2b-campaign-test-planner) → [7. Reach](https://github.com/rachelhong-marketing/b2b-outreach-nurture-agent) → [8. Report](https://github.com/rachelhong-marketing/b2b-campaign-reporting-agent) → **9. Prove**
 
@@ -126,7 +126,7 @@ A team wanted multi-touch attribution, but the Campaign Influence report came ba
 **2. An influence report can make one email look like it touched every deal.**
 Email campaigns often add everyone on the send list as a campaign member with a status like "Sent" or "Received." If those statuses count, the influence report credits the email on every deal those people are part of, whether or not anyone opened it. Before presenting influenced pipeline, filter to people who actually clicked, attended or downloaded, so the number holds up when sales asks about it. See [Part 7](docs/07-reconcile-and-audit.md).
 
-## The B2B Campaign Lifecycle Toolkit
+## The B2B Campaign Toolkit
 
 Nine tools, one per step of a B2B campaign, from positioning to proving pipeline. Each works on its own; together they cover the whole cycle. All sample data is made up.
 
